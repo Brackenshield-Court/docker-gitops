@@ -8,7 +8,7 @@
 
 services:
   adguard-home:
-    image: adguard/adguardhome:v1.0.1@sha256:53ab56791bd418ba6675f8a57ff48e4c24333cfe01dd522af9373d33527ce54d  # latest stable release as of 2026-08-17 (release date 2026-06-02) — check https://github.com/AdguardTeam/AdGuardHome/releases before bumping
+    image: adguard/adguardhome:v1.0.3@sha256:3b4649c9b1488ba0f4aca57c9a054bf70af1d712d34accd061c7d6fb7e450eb5  # latest stable release as of 2026-08-17 (release date 2026-06-02) — check https://github.com/AdguardTeam/AdGuardHome/releases before bumping
     container_name: adguard-home
     hostname: adguard-home
     restart: always
