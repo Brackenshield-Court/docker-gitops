@@ -13,7 +13,7 @@ services:
       - /srv/homelab/qbittorrent/appdata:/config
       - /srv/homelab/qbittorrent/downloads:/downloads #optional
     ports:
-      - 8088:8080
+      - 8088:8088
       - 6881:6881
       - 6881:6881/udp
     stop_grace_period: "10s" #optional
